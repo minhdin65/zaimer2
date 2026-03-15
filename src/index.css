@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@layer components {
+  .legal-content h2 {
+    @apply text-2xl font-bold text-slate-900 mt-12 mb-6;
+  }
+  .legal-content p {
+    @apply text-slate-600 leading-relaxed mb-6;
+  }
+  .legal-content ul {
+    @apply list-disc pl-6 text-slate-600 leading-relaxed mb-6 space-y-2;
+  }
+}
