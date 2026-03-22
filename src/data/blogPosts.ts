@@ -2,186 +2,225 @@ export const blogPosts = [
   {
     id: 'how-online-microloans-work-in-kazakhstan',
     date: '2025-01-15',
-    title: 'How Online Microloans Work in Kazakhstan',
-    metaDescription: 'Learn the basics of online microloans in Kazakhstan, how they operate, and what you need to know before applying.',
-    heroImage: 'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=1200&auto=format&fit=crop',
-    heroImageAlt: 'Digital finance and online banking concept',
+    title: 'Қазақстандағы онлайн микроқарыздар қалай жұмыс істейді',
+    metaDescription:
+      'Қазақстанда онлайн микроқарыздардың қалай жұмыс істейтінін, олардың ерекшеліктерін және өтінім бермес бұрын нені ескеру керектігін біліңіз.',
+    heroImage:
+      'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=1200&auto=format&fit=crop',
+    heroImageAlt: 'Цифрлық қаржы және онлайн банкинг',
     readTime: 10,
-    intro: 'Online microloans have become one of the most widely used financial tools in Kazakhstan, offering a fast and transparent way to access short-term funds without visiting a bank. Whether you need to cover an unexpected expense, bridge a temporary cash shortfall, or handle an emergency, understanding how these services work is the first step to using them safely and effectively. This article explains the basics: how digital lending has grown in Kazakhstan, how the process works from application to disbursement, and what you should know before you apply.',
+    intro:
+      'Онлайн микроқарыздар Қазақстандағы ең кең таралған қысқа мерзімді қаржылық құралдардың біріне айналды. Банктік бөлімшеге бармай‑ақ, қаражатқа тез қол жеткізуге мүмкіндік береді. Мұндай сервистердің қалай жұмыс істейтінін түсіну – оларды қауіпсіз әрі жауапты пайдалану үшін алғашқы маңызды қадам.',
     subheadings: [
       {
-        title: 'The Rise of Digital Lending',
-        content: 'In recent years, Kazakhstan\'s financial landscape has shifted strongly toward digital services. More people own smartphones and have internet access, and both the government and private sector have invested in digital infrastructure. As a result, online microloans have emerged as a practical alternative to traditional bank loans and informal lending.\n\nThese platforms allow you to apply for small amounts of money entirely online, at any time. You can complete the process from home or on the go, without visiting a branch or standing in line. For many users, this convenience and speed are the main advantages, especially when funds are needed quickly for urgent situations.',
-        image: 'https://images.unsplash.com/photo-1563013544-824ae1b704d3?q=80&w=800&auto=format&fit=crop',
-        imageAlt: 'Person using smartphone for online banking'
+        title: 'Цифрлық қарыз берудің дамуы',
+        content:
+          'Соңғы жылдары Қазақстанның қаржы инфрақұрылымы белсенді түрде цифрландырылып келеді. Интернетке қолжетімділіктің артуы мен смартфондардың кең таралуы онлайн микроқарыз сервистерінің пайда болуына ықпал етті. Олар дәстүрлі банктік кредиттерге және бейресми қарыз алуға балама ретінде қарастырылады.\n\nОнлайн платформа арқылы клиент кез келген жерден, кез келген уақытта өтінім бере алады. Пайдаланушы жеке кабинет ашады, деректерін енгізеді, жеке басын растайды және шешімді күтіп, қаражатты банк картасына немесе шотына алады. Көптеген адамдар үшін ыңғайлылық пен жылдамдық – осындай сервистердің басты артықшылығы, әсіресе күтпеген шығындарды жабу қажет болғанда.',
+        image:
+          'https://images.unsplash.com/photo-1563013544-824ae1b704d3?q=80&w=800&auto=format&fit=crop',
+        imageAlt: 'Онлайн банкингті пайдаланушы адам'
       },
       {
-        title: 'How the Process Works',
-        content: 'The process usually follows a clear path from registration to receiving funds. First, you create an account on the lending platform, using your phone number and email and setting a secure password. Next, you fill out an application with personal details (such as your full name, date of birth, and address), employment information, and basic financial data. This helps the lender assess your ability to repay.\n\nTo meet regulatory and security requirements, you will need to verify your identity. This often means uploading a clear photo or scan of your national ID or passport, and sometimes taking a selfie. Once your application and documents are submitted, the platform reviews them—often with automated systems—and may provide a decision within minutes or hours. If you are approved and accept the loan terms, the funds are typically transferred to your designated bank account or card, sometimes on the same day.',
-        image: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=800&auto=format&fit=crop',
-        imageAlt: 'Document verification and application process'
+        title: 'Процесс қалай жүреді',
+        content:
+          'Әдетте процесс қарапайым бірнеше қадамнан тұрады. Алдымен пайдаланушы платформада тіркеледі: телефон нөмірін, электрондық поштасын және басқа да байланыс деректерін енгізіп, құпиясөз ойлап табады. Кейін өтінім формасын толтырады – онда толық аты‑жөні, туған күні, мекенжайы, жұмысы және кірісі туралы ақпарат сұралады. Бұл мәліметтер қарыз берушіге төлем қабілеттілікті бағалауға көмектеседі.\n\nҚолданыстағы заңнама мен қауіпсіздік талаптарына сай болу үшін жеке басын растау қажет. Көп жағдайда ЖСН мен жеке куәліктің фотосын (немесе сканын) жүктеу, кейде селфи түсіру сұралады. Құжаттар жіберілгеннен кейін платформа деректерді автоматты жүйелер арқылы немесе операторлар көмегімен тексереді. Кейбір жағдайларда шешім бірнеше минутта, ал кейде бірнеше сағат ішінде шығады. Егер өтінім мақұлданып, клиент шарттармен келісе болса, қаражат көрсетілген банк шотына немесе картаға аударылады.',
+        image:
+          'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=800&auto=format&fit=crop',
+        imageAlt: 'Құжаттарды тексеру және өтінім процесі'
       },
       {
-        title: 'Key Characteristics of Microloans',
-        content: 'Microloans are defined by a few main features. Loan amounts are usually relatively small, suited to covering a specific short-term need rather than a large purchase or long-term project. Repayment terms are short—often from a few days to a few weeks or months—so the commitment is limited in time.\n\nThese products are intended to bridge temporary gaps, such as an unexpected bill or a one-off expense. They are not designed for long-term financing, repeated borrowing, or as a substitute for a stable budget or savings. Understanding this helps you use them only when appropriate and avoid over-indebtedness.',
-        image: 'https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?q=80&w=800&auto=format&fit=crop',
-        imageAlt: 'Financial planning and budgeting'
+        title: 'Микроқарыздардың негізгі ерекшеліктері',
+        content:
+          'Микроқарыздарды басқа қаржылық өнімдерден ерекшелендіріп тұратын бірнеше маңызды сипаттама бар. Біріншіден, қарыз сомасы әдетте шағын болады – ол нақты бір төтенше немесе қысқа мерзімді қажеттілікті жабуға арналған. Екіншіден, өтеу мерзімі қысқа: бірнеше күннен бірнеше аптаға немесе айға дейін.\n\nМұндай өнімдер ұзақ мерзімді жоспарлар мен ірі сатып алуларға емес, уақытша қаржылық алшақтықты жабуға арналған. Сондықтан оларды тұрақты түрде немесе ұзақ уақыт бойы пайдалану қарыз жүктемесінің артуына әкелуі мүмкін. Осы ерекшеліктерді түсіне отырып, микроқарызды тек нақты қажеттілік туындағанда және қайтару жоспары айқын болған жағдайда ғана алған дұрыс.',
+        image:
+          'https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?q=80&w=800&auto=format&fit=crop',
+        imageAlt: 'Қаржылық жоспарлау және бюджет'
       }
     ],
-    conclusion: 'Online microloans in Kazakhstan offer clear benefits in terms of speed and convenience, but they work best when used thoughtfully. Before you apply, take time to read the full terms, including the interest rate, fees, and repayment schedule. Make sure the total repayment amount fits your budget and that you have a realistic plan to pay on time. Used responsibly, these tools can help you manage a temporary shortfall without compromising your long-term financial health.'
+    conclusion:
+      'Қазақстандағы онлайн микроқарыздар жылдамдық пен қолжетімділік тұрғысынан айқын артықшылықтарға ие, бірақ оларды жауапкершілікпен пайдалану өте маңызды. Өтінім бермес бұрын мөлшерлемені, комиссияларды, жалпы қайтару сомасын және өтеу мерзімін мұқият оқып шығыңыз. Бюджетіңізге сәйкес келетініне және төлемді уақытында жасай алатыныңызға сенімді болыңыз.'
   },
   {
     id: 'step-by-step-guide-to-applying-for-a-loan-on-zaimer-skin',
     date: '2025-02-10',
-    title: 'Step-by-Step Guide to Applying for a Loan on Zaimer.skin',
-    metaDescription: 'A comprehensive guide on how to navigate the application process on Zaimer.skin, from registration to receiving funds.',
+    title: 'Zaimer.skin сервисінде қарызға өтінімді қадам‑қадаммен қалай беру керек',
+    metaDescription:
+      'Zaimer.skin платформасында қарызға өтінім беру процесін – тіркелуден бастап қаражатты алуға дейін – қадам‑қадаммен түсіндіретін толық нұсқаулық.',
     heroImage: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop',
     heroImageAlt: 'Step by step process and checklist',
     readTime: 12,
-    intro: 'Applying for a loan online can feel unfamiliar if you have never done it before. This guide walks you through the typical steps involved when using a platform like Zaimer.skin, so you know what to expect at each stage. From creating an account to receiving the funds, we explain what information you will need, how verification works, and how to avoid common mistakes. With a bit of preparation, the process can be straightforward and quick.',
+    intro:
+      'Онлайн қарызға алғаш рет өтінім беру кей адамдарға түсініксіз көрінуі мүмкін. Бұл мақалада Zaimer.skin сияқты платформада әдетте орындалатын қадамдарды біртіндеп қарастырамыз. Алдын ала дайындық жасап, қандай ақпарат қажет болатынын біліп алсаңыз, бүкіл процесс әлдеқайда жылдам әрі ыңғайлы өтеді.',
     subheadings: [
       {
-        title: 'Step 1: Registration',
-        content: 'The first step is to create an account on the platform. You will be asked for basic contact information: usually your mobile phone number (which is often used as your login) and your email address. You will also need to set a strong, unique password. Make sure you have access to your phone and email, as the platform may send verification codes or important notices to these channels.\n\nKeep your login details secure and do not share them with anyone. If the service offers two-factor authentication, enable it for extra security. Once your account is created, you can log in and proceed to the loan application.',
+        title: '1‑қадам: Тіркелу',
+        content:
+          'Алдымен платформада жеке кабинет ашу керек. Көп жағдайда сізден ұялы телефон нөмірін, электрондық пошта мекенжайын енгізу және күшті, бірегей құпиясөз ойлап табу сұралады. Телефон нөмірі көбіне логин ретінде пайдаланылады және оған растау коды жіберілуі мүмкін.\n\nТіркелу барысында көрсетілген байланыс деректеріне қолжетімді екеніңізге көз жеткізіңіз, өйткені маңызды хабарламалар, ескертулер немесе растау кодтары сол жерге келеді. Егер қосымша қауіпсіздік параметрлері (мысалы, екі факторлы аутентификация) қолжетімді болса, оларды қосқан жөн.',
         image: 'https://images.unsplash.com/photo-1611162616475-46b635cb6868?q=80&w=800&auto=format&fit=crop',
         imageAlt: 'Registration and account creation on mobile'
       },
       {
-        title: 'Step 2: Completing the Application',
-        content: 'After logging in, you will need to fill out the loan application form. This typically includes personal details (full name, date of birth, address, and sometimes ID number), employment information (employer name, position, and income), and basic financial data. The lender uses this to assess your eligibility and ability to repay.\n\nAnswer all questions honestly and accurately. Inconsistent or false information can lead to rejection or legal issues. Have your ID and any proof of income handy so you can enter the correct details. You may also be asked to choose the loan amount and repayment term that suit your needs.',
+        title: '2‑қадам: Өтінім формасын толтыру',
+        content:
+          'Жеке кабинетке кіргеннен кейін қарызға өтінім формасын толтыру қажет. Онда әдетте толық аты‑жөніңіз, туған күніңіз, тіркеу және нақты тұратын мекенжайыңыз, ЖСН, байланыс деректеріңіз сұралады. Сонымен қатар жұмыс туралы мәліметтер (жұмыс берушінің атауы, лауазымыңыз, табыс мөлшері) және басқа да қаржылық ақпарат енгізіледі.\n\nБарлық сұрақтарға шынайы және дәл жауап беру өте маңызды. Жалған ақпарат беру немесе деректерді жасыру өтінімнің бас тартылуына немесе болашақта заңдық салдарға әкелуі мүмкін. Сондай‑ақ осы кезеңде қарыз сомасын және өтеу мерзімін таңдайсыз – мүмкіндігінше өз мүмкіндігіңізге сәйкес параметрлерді таңдаңыз.',
         image: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=800&auto=format&fit=crop',
         imageAlt: 'Filling out application form'
       },
       {
-        title: 'Step 3: Identity Verification',
-        content: 'To comply with regulations and prevent fraud, the platform will ask you to verify your identity. This usually involves uploading a clear photo or scan of your national ID card or passport. Some services also require a selfie to match your face to the document. Follow the on-screen instructions carefully: good lighting, a clear image, and all corners of the document visible will help avoid delays.\n\nVerification may be automated or reviewed by staff. If your submission is rejected, you will typically receive a reason and the option to upload again. Keep your documents in a safe place and ensure they are valid and not expired.',
+        title: '3‑қадам: Жеке басын растау',
+        content:
+          'Қолданыстағы ережелер мен алаяқтықтың алдын алу мақсатында платформа сізден жеке басыңызды растауды өтінеді. Бұл әдетте жеке куәліктің немесе төлқұжаттың анық фотосын (не сканын) жүктеуді талап етеді. Кейбір сервистер бет‑бейнеңізді құжаттағы суретпен салыстыру үшін селфи түсіруді сұрайды.\n\nНұсқауларды мұқият орындаңыз: жарық жақсы түсуі, құжаттың барлық бұрышы көрінуі, мәтін анық оқылуы тиіс. Жүктелген сурет сапасыз болса, тексеру кешігуі мүмкін немесе құжаттарды қайта жіберу талап етіледі.',
         image: 'https://images.unsplash.com/photo-1553729459-efe14ef6055d?q=80&w=800&auto=format&fit=crop',
         imageAlt: 'ID document and identity verification'
       },
       {
-        title: 'Step 4: Review and Approval',
-        content: 'Once you have submitted your application and documents, the platform will review your information. Many lenders use automated systems to check your data and perform basic checks, which can result in a decision within minutes. In other cases, manual review may be needed, which can take a few hours or longer.\n\nYou may receive the result by in-app notification, SMS, or email. If approved, you will usually see the loan offer: the amount, interest rate, fees, repayment date, and total amount to repay. Read this carefully before accepting. If you have questions, contact customer support before you agree to the terms.',
+        title: '4‑қадам: Қарау және мақұлдау',
+        content:
+          'Өтінім мен құжаттар жіберілгеннен кейін платформа сіздің деректеріңізді қарайды. Көптеген сервис автоматтандырылған жүйелерді пайдаланады, сол себепті шешім бірнеше минуттың ішінде шығуы мүмкін. Кейбір жағдайларда қосымша тексеріс жүргізіліп, процесс біраз уақыт алуы ықтимал.\n\nНәтиже әдетте СМС, e‑mail немесе сайттағы жеке кабинет арқылы хабарланады. Егер өтінім мақұлданса, сізге қарыз ұсынысы көрсетіледі: сома, пайыздық мөлшерлеме, комиссиялар, өтеу күні және жалпы қайтару сомасы. Құжатты қабылдамас бұрын әр тармағын мұқият оқып шығыңыз. Сұрақтар туындаса, келісімге қол қоймас бұрын қолдау қызметіне жүгінген дұрыс.',
         image: 'https://images.unsplash.com/photo-1554224154-22dec7ec8818?q=80&w=800&auto=format&fit=crop',
         imageAlt: 'Review and approval notification'
       },
       {
-        title: 'Step 5: Receiving Funds',
-        content: 'If you accept the loan offer, the next step is receiving the funds. You will have specified your bank account or card during the application. The transfer is usually made to that account; processing times vary by lender and bank, but funds can sometimes arrive on the same day.\n\nOnce the money is in your account, the loan agreement is in effect. Note your repayment date and set a reminder. Consider setting aside the repayment amount so you can pay on time and avoid late fees or negative effects on your credit history.',
+        title: '5‑қадам: Қаражатты алу',
+        content:
+          'Сіз ұсынылған шарттармен келіскен соң, келесі қадам – қаражатты алу. Өтінім кезінде көрсеткен банк шотыңызға немесе картаңызға аудару жүзеге асырылады. Банктер мен төлем жүйелеріне байланысты ақша сол күні немесе келесі жұмыс күні түсуі мүмкін.\n\nҚаражат түскен сәттен бастап қарыз шарты күшіне енеді. Өтеу күнін күнтізбеге белгілеп, алдын ала ескерту орнатыңыз. Мүмкін болса, қарыз сомасын және пайыздарын алдын ала бөлек сақтап қойған жөн, осылайша төлемді кешіктірмей, қосымша айыппұлдар мен кредиттік тарихқа кері әсердің алдын аласыз.',
         image: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?q=80&w=800&auto=format&fit=crop',
         imageAlt: 'Bank card and receiving funds'
       }
     ],
-    conclusion: 'The application process on platforms like Zaimer.skin is designed to be clear and step-by-step. By preparing your documents in advance, providing accurate information, and reading all terms before accepting, you can complete the process smoothly. If anything is unclear, do not hesitate to contact customer support. A well-informed borrower is better equipped to use short-term loans responsibly.'
+    conclusion:
+      'Zaimer.skin сияқты онлайн платформалардағы қарызға өтінім беру процесі құрылымы жағынан қарапайым және қадам‑қадаммен орындалады. Алдын ала құжаттарыңызды дайындап, барлық мәліметтерді шынайы түрде енгізіп, шарттарды мұқият оқысаңыз, рәсімдеу көп уақыт алмайды.'
   },
   {
     id: 'tips-for-responsible-online-borrowing',
     date: '2025-02-28',
-    title: 'Tips for Responsible Online Borrowing',
-    metaDescription: 'Essential tips and best practices for managing online loans responsibly and avoiding common financial pitfalls.',
+    title: 'Онлайн қарызды жауапты түрде қалай пайдалану керек',
+    metaDescription:
+      'Онлайн қарыздарды қауіпсіз пайдалану және қаржылық қиындықтардан сақтану үшін маңызды кеңестер мен жақсы тәжірибелер.',
     heroImage: 'https://images.unsplash.com/photo-1579621970795-87facc2f976d?q=80&w=1200&auto=format&fit=crop',
     heroImageAlt: 'Responsible money management',
     readTime: 9,
-    intro: 'Online loans can be a helpful way to cover emergencies or temporary shortfalls, but they need to be managed carefully. Without a clear plan, it is easy to borrow more than you need or struggle with repayment. This article offers practical tips for responsible borrowing: how to assess whether you really need a loan, how to understand the full cost, how much to borrow, and how to plan repayment. Applying these principles can help you avoid stress and protect your financial stability.',
+    intro:
+      'Онлайн қарыздар күтпеген шығындарды жабуға көмектесетін ыңғайлы құрал бола алады, бірақ дұрыс жоспарланбаса, айтарлықтай қаржылық жүктемеге әкелуі мүмкін. Жауапты қарыз алу – бюджетіңізді қорғап, ұзақ мерзімді қаржылық тұрақтылықты сақтаудың кілті.',
     subheadings: [
       {
-        title: 'Assess Your Needs',
-        content: 'Before applying for a loan, ask yourself whether the expense is truly necessary and urgent. Can you cover it in another way—for example, by cutting non-essential spending, using savings, or waiting until your next paycheck? If the purchase can be delayed, it may be better to save up instead of borrowing.\n\nReserve loans for real emergencies or essential one-off expenses, such as a medical bill or a critical repair. Using them for non-urgent or discretionary spending can lead to unnecessary cost and debt. A simple rule: if you can wait, consider waiting.',
+        title: 'Қажеттілікті дұрыс бағалау',
+        content:
+          'Қарызға өтінім берер алдында шынымен де қарыз қажет пе деген сұраққа шынайы жауап беріңіз. Қаражатты басқа жолмен таба аласыз ба – мысалы, уақытша шығындарды қысқарту, жинақ ақшаны пайдалану немесе шығынды біраз уақытқа кейінге қалдыру? Егер жоспарлауға болатын немесе шұғыл емес шығын болса, қарыз алмау жақсырақ болуы мүмкін.\n\nОнлайн микроқарыздарды көбінесе күтпеген және шұғыл жағдайларға – емделу шығындары, шұғыл жөндеу жұмыстары немесе табыстың уақытша кідіріп қалуы секілді жағдайларға қолданған дұрыс.',
         image: 'https://images.unsplash.com/photo-1559526324-4b87b5e36e44?q=80&w=800&auto=format&fit=crop',
         imageAlt: 'Evaluating needs and priorities'
       },
       {
-        title: 'Understand the Costs',
-        content: 'Always look at the total cost of the loan, not just the amount you receive. This includes the interest rate (often expressed as a daily or monthly rate), any one-off fees, and possible charges for late or missed payments. Lenders are required to present this information clearly; take time to read it.\n\nCheck that the total repayment amount fits comfortably within your budget. If the monthly or one-off payment would strain your finances, consider borrowing less, choosing a longer term (if available and affordable), or exploring other options. Knowing the full cost helps you make an informed decision and avoid surprises.',
+        title: 'Қарыздың толық құнын түсіну',
+        content:
+          'Қарыз алмас бұрын оның толық құнын есептеу маңызды. Бұл тек негізгі сома емес, сондай‑ақ пайыздық мөлшерлеме, бір реттік комиссиялар, пролонгация үшін төлемдер және кешіктірілгені үшін айыппұлдар болуы мүмкін. Қызмет көрсетушінің сайтында жалпы қайтару сомасы мен күнтізбесі көрсетілуі тиіс – сол ақпаратты мұқият оқып шығыңыз.\n\nӘртүрлі ұсыныстарды салыстырғанда тек пайыздық мөлшерлемеге ғана емес, нақты қайтару сомасына және мерзіміне назар аударыңыз. Қысқа мерзімде жоғары пайыздық мөлшерлеме кейде ұзақ мерзімдегі төмен пайыздан арзан түсетін жағдайлар да болады.',
         image: 'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=800&auto=format&fit=crop',
         imageAlt: 'Understanding interest and fees'
       },
       {
-        title: 'Borrow Only What You Need',
-        content: 'It can be tempting to request more than you need, especially if the platform offers a higher amount. Remember that every extra amount borrowed increases the interest and fees you will pay and can make repayment harder. Stick to the sum that covers your actual need.\n\nIf your situation changes and you no longer need the full amount, some lenders allow you to repay early, which may reduce the total cost. Check the terms for early repayment options. In general, the less you borrow, the easier it is to stay in control of your finances.',
+        title: 'Тек қажет мөлшерде қарыз алу',
+        content:
+          'Кейде платформа сіз жоспарлағаннан көбірек соманы ұсынуы мүмкін. Мұндайда «мүмкіндік бар екен» деп, қажеттен артық алғыңыз келуі ықтимал. Бірақ қарыз сомасы ұлғайған сайын, төленетін пайыздар мен басқа да шығындар да артады – бұл қарызды уақытында қайтаруды қиындатады.\n\nӨзіңізге нақты: «Қазір маған қандай сома жеткілікті?» деген сұрақ қойыңыз және сол сомамен шектелуге тырысыңыз. Егер кейіннен бұл соманың бір бөлігінен бас тарту немесе ерте өтеу мүмкіндігі болса, шарттардан ерте қайтару ережелерін оқып шығыңыз.',
         image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop',
         imageAlt: 'Choosing the right loan amount'
       },
       {
-        title: 'Plan Your Repayment',
-        content: 'Before you accept the loan, have a clear plan for how you will repay it on time. Identify the repayment date and the exact amount due. Set a reminder a few days before so you have enough funds in your account. If possible, treat the repayment as a fixed expense and set the money aside as soon as you receive the loan.\n\nMissing a payment can lead to extra fees, a higher effective cost, and a negative impact on your credit history. If you anticipate difficulty repaying, contact the lender as early as possible to ask about options. Some platforms may offer a short extension or a revised plan, but this depends on their policy and your situation.',
+        title: 'Өтеу жоспарын алдын ала жасау',
+        content:
+          'Қарыз шартына қол қоймас бұрын толық өтеу жоспарын ой елегінен өткізіңіз. Қай күні, қандай сома төлеуіңіз керектігін, бұл төлем басқа міндеттемелерге (тұрғын үй төлемі, коммуналдық қызметтер, азық‑түлік, көлік шығындары) қалай әсер ететінін есептеңіз. Мүмкін болса, қарыз сомасы түскен бойда жоспарланған төлемді бөлек шотта немесе конвертте сақтап қойған дұрыс.\n\nТөлемді кешіктіру қосымша комиссиялар мен айыппұлдарға, сондай‑ақ кредиттік тарихтың нашарлауына әкелуі мүмкін. Егер қаржылық қиындық туындап, уақытында төлей алмайтыныңызды білсеңіз, қарыз беруші ұйыммен ертерек байланысып, мүмкін болатын опцияларды (мерзімді ауыстыру, бөліп төлеу, т.б.) сұраңыз.',
         image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=800&auto=format&fit=crop',
         imageAlt: 'Calendar and repayment planning'
       }
     ],
-    conclusion: 'Responsible borrowing comes down to planning and honesty with yourself about your needs and capacity. By assessing whether you really need a loan, understanding the full cost, borrowing only what is necessary, and planning repayment in advance, you can use online loans in a way that supports rather than undermines your financial health.'
+    conclusion:
+      'Жауапты онлайн қарыз алу – бұл ең алдымен өз қажеттілігіңіз бен мүмкіндігіңізді дұрыс бағалау. Қарыз сізге расымен керек пе, оның толық құны қандай, қандай сома қолайлы және қалай уақытында қайтарасыз – осы сұрақтарға шынайы жауап беріңіз.'
   },
   {
     id: 'comparing-online-loan-services-in-kazakhstan',
     date: '2025-03-05',
-    title: 'Comparing Online Loan Services in Kazakhstan',
-    metaDescription: 'What to look for when comparing different online microloan providers in Kazakhstan to find the best fit for your needs.',
+    title: 'Қазақстандағы онлайн қарыз сервистерін салыстыру',
+    metaDescription:
+      'Қазақстандағы түрлі онлайн микроқарыз беру сервистерін салыстырып, өзіңізге ең қолайлы нұсқаны қалай таңдауға болатынын біліңіз.',
     heroImage: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=80&w=1200&auto=format&fit=crop',
     heroImageAlt: 'Comparing options and making choices',
     readTime: 11,
-    intro: 'Kazakhstan has a growing number of online lending platforms, each with different offers, terms, and practices. Comparing them can help you find a service that fits your needs and offers transparent, fair conditions. This article outlines the main factors to compare: interest rates and fees, loan terms and flexibility, transparency and reputation, and customer support. Using these criteria can help you make a more informed choice and avoid unsuitable or unclear products.',
+    intro:
+      'Қазақстан нарығында онлайн қарыз ұсынатын сервистердің саны артып келеді. Әрқайсысы түрлі мөлшерлемелер, мерзімдер, шарттар мен сервистік деңгей ұсынады. Дұрыс таңдау жасау үшін бірнеше негізгі критерий бойынша салыстыру қажет.',
     subheadings: [
       {
-        title: 'Interest Rates and Fees',
-        content: 'The cost of borrowing is one of the most important factors. Compare the interest rate (daily, monthly, or annual) and how it translates into the total amount you will repay. A slightly lower rate can make a noticeable difference over the life of the loan. Also look for one-off fees (e.g. processing or insurance) and any charges for late or missed payments.\n\nEnsure you are comparing like with like: same loan amount and same term. Some platforms show the total repayment amount clearly; use this to compare the real cost. Be cautious of offers that seem unusually cheap or that do not clearly state the full cost.',
+        title: 'Пайыздық мөлшерлемелер мен комиссиялар',
+        content:
+          'Қарыздың құнын анықтайтын басты факторлардың бірі – пайыздық мөлшерлеме. Ол тәуліктік, айлық немесе жылдық форматта көрсетілуі мүмкін. Бір қарағанда мөлшерлемелер ұқсас көрінеді, бірақ нақты қайтару сомасы, өтеу мерзімі мен қосымша шығындарды есептегенде айтарлықтай айырмашылық туындауы мүмкін.\n\nСонымен қатар өңдеу, қызмет көрсету, мерзімді ұзарту үшін алынатын түрлі комиссияларға және төлем кешіктірілген жағдайда салынатын айыппұлдарға көңіл бөліңіз. Сервис сайтында «жалпы қайтару сомасы» немесе калькулятор арқылы есептелген мысалдар болса, соларды бірнеше платформа арасында салыстырып көріңіз.',
         image: 'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=800&auto=format&fit=crop',
         imageAlt: 'Interest rates comparison'
       },
       {
-        title: 'Loan Terms and Flexibility',
-        content: 'Different platforms offer different loan amounts and repayment periods. Some focus on very short-term microloans (e.g. a few weeks), while others may offer longer terms or installment plans. Consider what fits your situation: do you need a small amount for a short time, or a larger sum with more time to repay?\n\nCheck whether you can choose the repayment date within a range, and whether early repayment is allowed and how it affects the cost. Flexibility can help you align the loan with your income and avoid unnecessary stress.',
+        title: 'Қарыз шарттары және икемділік',
+        content:
+          'Әр платформа әртүрлі қарыз сомасын, өтеу мерзімін және төлеу кестесін ұсынады. Кейбір сервистер тек қысқа мерзімге шағын сома беруге маманданса, басқаларында бірнеше айға немесе бөліп төлеумен өтеу мүмкіндігі болуы мүмкін. Өз жағдайыңызға қай опция көбірек сәйкес келетінін анықтаңыз.\n\nСондай‑ақ өтеу күнін таңдау еркіндігіне көңіл бөліңіз. Кей платформалар айдың белгілі бір күнін ғана ұсынса, басқалары жалақы алатын күнге жақын датаны таңдауға мүмкіндік береді. Ерте өтеу мүмкіндігі мен оның шарттарын да тексеріп шығыңыз.',
         image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&auto=format&fit=crop',
         imageAlt: 'Loan terms and options'
       },
       {
-        title: 'Transparency and Reputation',
-        content: 'Look for a lender that communicates clearly. Terms and conditions, the full cost of the loan, and the repayment schedule should be easy to find and understand before you apply. Avoid platforms that hide important information or use confusing language.\n\nResearch the lender\'s reputation. Read independent reviews and check whether the company is licensed or registered with the relevant authorities in Kazakhstan. A good track record and transparent communication are strong indicators of a reliable service.',
+        title: 'Ашықтық және бедел',
+        content:
+          'Сенімді сервис – бұл ең алдымен ақпаратты ашық көрсететін және клиентпен адал жұмыс істейтін сервис. Қарыз мөлшерлемелері, комиссиялар, жалпы қайтару сомасы, мерзімін ұзартудың және төлем кешіктірудің салдары секілді негізгі шарттар сайтта айқын әрі түсінікті жазылуы тиіс.\n\nПлатформаның беделін де тексеру маңызды. Тәуелсіз пікірлерді, форумдар мен әлеуметтік желілердегі талқылауларды оқып шығыңыз. Сондай‑ақ сервистің тиісті мемлекеттік органдарда тіркелген‑тіркелмегенін және лицензияларының бар‑жоғын анықтаңыз.',
         image: 'https://images.unsplash.com/photo-1560472354-b33ff0c44a43?q=80&w=800&auto=format&fit=crop',
         imageAlt: 'Transparent terms and reviews'
       },
       {
-        title: 'Customer Support',
-        content: 'Reliable customer support matters, especially if you have questions during the application, need help with repayment, or run into a problem. Check whether the platform offers support by phone, chat, or email, and what the hours are. Read reviews to see how responsive and helpful the support team is.\n\nGood support can make the difference between a smooth experience and a frustrating one. Before you commit, it may be worth testing how quickly they respond to a simple question.',
+        title: 'Клиенттерге қолдау көрсету',
+        content:
+          'Қарыз алушы ретінде сізде сұрақтар туындауы немесе қиындықтар болуы мүмкін – осы сәтте жедел әрі сыпайы қолдау көрсету маңызды рөл атқарады. Қандай байланыс арналары бар екенін (телефон, онлайн‑чат, e‑mail), олардың жұмыс уақыты мен жауап беру жылдамдығын біліп алыңыз.\n\nҚолдау қызметінің сапасы туралы пікірлерді де қарап көріңіз. Егер клиенттер сұрақтарына жауап ала алмай жүргенін, хаттарға ұзақ уақыт бойы жауап берілмейтінін жиі жазса, бұл ойлануға себеп.',
         image: 'https://images.unsplash.com/photo-1551431009-a802eeec77b1?q=80&w=800&auto=format&fit=crop',
         imageAlt: 'Customer support and help'
       }
     ],
-    conclusion: 'Taking time to compare online loan services can save you money and help you avoid poor experiences. Focus on total cost, terms that suit your needs, transparency, and the quality of customer support. With a bit of research, you can choose a provider that aligns with your situation and values.'
+    conclusion:
+      'Онлайн қарыз сервистерін салыстыру біраз уақыт пен назар талап етеді, бірақ бұл күш‑жігер көбіне өзін толық ақтайды. Пайыздық мөлшерлемелер мен комиссияларды, қарыз шарттары мен икемділікті, сервистің ашықтығы мен беделін, сондай‑ақ клиенттерге қолдау көрсету сапасын мұқият зерделеу арқылы сіз өз жағдайыңызға барынша сәйкес нұсқаны таңдай аласыз.'
   },
   {
     id: 'what-to-consider-before-taking-a-short-term-loan',
     date: '2025-03-12',
-    title: 'What to Consider Before Taking a Short-Term Loan',
-    metaDescription: 'Important factors to evaluate before committing to a short-term online loan to ensure it aligns with your financial situation.',
+    title: 'Қысқа мерзімді қарыз алар алдында нені ескеру керек',
+    metaDescription:
+      'Қысқа мерзімді онлайн қарыз алуды жоспарламас бұрын, өз жағдайыңызға сәйкес дұрыс шешім қабылдау үшін нені ой елегінен өткізу қажет екенін біліңіз.',
     heroImage: 'https://images.unsplash.com/photo-1554224154-22dec7ec8818?q=80&w=1200&auto=format&fit=crop',
     heroImageAlt: 'Considering financial decisions',
     readTime: 10,
-    intro: 'Short-term loans are designed for immediate, temporary needs. Before you sign an agreement, it is important to consider whether the loan is appropriate for your situation and whether you can repay it without difficulty. This article covers four key areas: the urgency of the expense, the impact on your budget, possible alternatives, and the importance of reading the terms and conditions. Reflecting on these points can help you make a decision that supports your financial well-being.',
+    intro:
+      'Қысқа мерзімді қарыздар – күтпеген және шұғыл қажеттіліктерді жабуға арналған құрал. Дегенмен, мұндай қарызды дұрыс пайдаланбаса, ол қаржылық қысымға және ұзақ мерзімді қиындықтарға алып келуі мүмкін. Шартқа қол қоймас бұрын бірнеше маңызды факторды бағалау қажет.',
     subheadings: [
       {
-        title: 'Urgency of the Expense',
-        content: 'Ask yourself whether the expense is truly urgent. Short-term loans are best suited to unexpected emergencies: a medical bill, an urgent repair, or another one-off necessity that you cannot cover from current income or savings. They are less suitable for routine expenses, discretionary purchases, or situations that could be planned for in advance.\n\nIf the need is not urgent, consider whether you can save up or wait. Borrowing for non-essential spending can create a habit of debt and make it harder to manage future emergencies. Reserve short-term loans for real, time-sensitive needs.',
+        title: 'Шығынның шұғылдығын бағалау',
+        content:
+          'Алдымен шығынның қаншалықты шұғыл екенін анықтаңыз. Бұл денсаулыққа, қауіпсіздікке немесе табысыңызға тікелей әсер ететін күтпеген жағдай ма (мысалы, шұғыл медициналық көмек, тұрғын үйдегі апатты жөндеу, негізгі жұмыс құралының бұзылуы)? Әлде шамалы кідіртсеңіз де болатын жоспарлы шығын ба?\n\nЕгер шығынды кейінге қалдыруға немесе басқа жолмен жабуға мүмкіндік болса, қарыз алмау дұрыс шешім болуы мүмкін.',
         image: 'https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?q=80&w=800&auto=format&fit=crop',
         imageAlt: 'Evaluating urgency of expense'
       },
       {
-        title: 'Impact on Your Budget',
-        content: 'Before accepting a loan, calculate how the repayment will affect your monthly budget. Add the repayment amount and date to your income and other expenses. Will you have enough left for rent, utilities, food, and other essentials? If repaying would leave you short or force you to skip other obligations, the loan may not be suitable, or you may need to borrow less or look for a different solution.\n\nConsider your income stability. If your job or income is uncertain, taking on a fixed repayment obligation can add stress. It is better to be conservative and only borrow when you are confident you can repay on time.',
+        title: 'Бюджетке әсерін есептеу',
+        content:
+          'Қарыз сомасын және оны өтеу мерзімін таңдағаннан кейін, ай сайынғы немесе бір реттік төлемнің сіздің бюджетті қалай өзгертетінін есептеңіз. Тұрақты табысыңызды, міндетті шығындарыңызды (тұрғын үй, коммуналдық қызметтер, азық‑түлік, көлік және т.б.) және басқа қарыздарыңызды ескеріңіз.\n\nЕгер төлемді жасау үшін басқа маңызды шығындарды қысқартуға тура келсе немесе үнемі «жетпей қалу» қаупі жоғары болса, қарыз мөлшерін азайтуға, мерзімді қайта қарауға немесе мүлде басқа шешім іздеуге тұрарлық.',
         image: 'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=800&auto=format&fit=crop',
         imageAlt: 'Budget and repayment impact'
       },
       {
-        title: 'Alternatives to a Loan',
-        content: 'Explore other options before borrowing. Could you use savings, even if it means depleting an emergency fund temporarily? Could family or friends help with a short-term, interest-free loan? Are there community or government assistance programs, or can you negotiate a payment plan with the creditor (e.g. a hospital or utility company)?\n\nSometimes a combination of small steps—cutting non-essential spending, selling an unused item, or taking on a short-term side job—can cover the need without a loan. Weigh the cost and commitment of a loan against these alternatives.',
+        title: 'Қарыздың баламалары',
+        content:
+          'Қарыз алмас бұрын, өзіңізге «басқа қандай нұсқалар бар?» деген сұрақ қойыңыз. Қысқа мерзімге жинақ ақшаны пайдалануға бола ма? Отбасы мүшелері немесе жақын достар уақытша, пайызсыз қолдау көрсете ала ма? Қоғамдық немесе мемлекеттік көмек бағдарламалары бар‑жоғын тексердіңіз бе?\n\nКейде бірқатар шағын қадамдардың жиынтығы – қажетсіз шығындарды қысқарту, сатуға болатын артық заттарды сату, қосымша табыс табу – қарызсыз‑ақ мәселені шешуге мүмкіндік береді.',
         image: 'https://images.unsplash.com/photo-1559526324-4b87b5e36e44?q=80&w=800&auto=format&fit=crop',
         imageAlt: 'Exploring alternatives'
       },
       {
-        title: 'Terms and Conditions',
-        content: 'Read the loan agreement thoroughly before you accept it. Understand the interest rate (and how it is applied), the exact repayment date, the total amount to be repaid, and any fees. Pay special attention to what happens if you pay late or miss a payment: extra charges, possible impact on your credit record, and any other consequences.\n\nIf anything is unclear, ask the lender or seek independent advice. Do not rely on verbal promises; the written contract is what counts. A few minutes spent reading the terms can prevent misunderstandings and help you make a decision you are comfortable with.',
+        title: 'Шарттарды мұқият оқу',
+        content:
+          'Қарызға қол қоймас бұрын ресми шарттарды толық оқып шығу – міндетті қадам. Пайыздық мөлшерлеме мен комиссиялардан бөлек, жалпы қайтару сомасына, өтеу күніне, төлем кешіккен жағдайда қандай айыппұлдар қарастырылғанына назар аударыңыз.\n\nЕгер мәтінде түсініксіз сәттер болса, қарыз берушіден түсініктеме сұраңыз немесе тәуелсіз сарапшыдан кеңес алыңыз. Ауызша уәделерге емес, жазбаша құжаттарға сүйеніңіз.',
         image: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=800&auto=format&fit=crop',
         imageAlt: 'Reading terms and conditions'
       }
     ],
-    conclusion: 'A short-term loan can be a useful tool when used for the right purpose and with a clear repayment plan. By considering the urgency of the expense, the impact on your budget, possible alternatives, and the full terms and conditions, you can decide whether a loan is the right choice for you and avoid unnecessary financial strain.'
+    conclusion:
+      'Қысқа мерзімді қарыз кей жағдайларда пайдалы құрал бола алады, бірақ ол әрқашан да міндетті немесе жалғыз шешім емес. Шығынның шұғылдығын, қарыздың бюджетіңізге әсерін, балама мүмкіндіктерді және шарттардың барлық тармақтарын бағалау арқылы, сіз өз мүддеңізді қорғайтын және ұзақ мерзімді қаржылық тұрақтылығыңызға зиян келтірмейтін шешім қабылдай аласыз.'
   }
 ];

@@ -9,9 +9,9 @@ const categoryIcons: Record<string, React.ReactNode> = {
 };
 
 const categoryLabels: Record<string, string> = {
-  loan: 'Loan product',
-  tool: 'Tool',
-  education: 'Education'
+  loan: 'Қарыз өнімі',
+  tool: 'Құрал',
+  education: 'Білім'
 };
 
 export default function Products() {

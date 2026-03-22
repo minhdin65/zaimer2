@@ -1,37 +1,42 @@
 export const reviews = [
   {
     id: 1,
-    name: 'Aidos N.',
-    location: 'Almaty',
+    name: 'Айдос Н.',
+    location: 'Алматы',
     rating: 4,
-    summary: 'The application process was straightforward and easy to understand. I appreciated the clear explanation of the terms before I agreed. The funds arrived within the expected timeframe. However, the interest rate is something to be mindful of for short-term borrowing.'
+    summary:
+      'Өтінім беру процесі қарапайым және түсінікті болды. Келіскенге дейін шарттардың анық түсіндірілуін бағаладым. Қаражат күтілетін мерзімде келді. Дегенмен қысқа мерзімді қарыз үшін пайыздық мөлшерлемеге назар аудару керек.'
   },
   {
     id: 2,
-    name: 'Yelena S.',
-    location: 'Astana',
+    name: 'Елена С.',
+    location: 'Астана',
     rating: 5,
-    summary: 'I needed funds for an unexpected car repair and Zaimer provided a transparent service. The identity verification was quick, and the customer support answered my questions clearly. It served its purpose well when I needed it.'
+    summary:
+      'Күтпеген көлік жөндеуі үшін қаражат қажет болды, Zaimer ашық қызмет көрсетті. Жеке басын растау жылдам болды, қолдау қызметі сұрақтарыма анық жауап берді. Қажет болғанда мақсатына жетті.'
   },
   {
     id: 3,
-    name: 'Timur K.',
-    location: 'Shymkent',
+    name: 'Тимур К.',
+    location: 'Шымкент',
     rating: 3,
-    summary: 'The service works as described. The website is easy to navigate, but I found the repayment options a bit rigid. It is crucial to make sure you can repay on the exact date to avoid extra fees. Overall, an informational and functional platform.'
+    summary:
+      'Қызмет сипатталғандай жұмыс істейді. Сайтты пайдалану оңай, бірақ өтеу нұсқалары біраз қатты деп ойладым. Қосымша айыппұлдардан аулақ болу үшін нақты күні төлей алатыныңызға көз жеткізу өте маңызды. Жалпы ақпараттық және функционалды платформа.'
   },
   {
     id: 4,
-    name: 'Madina B.',
-    location: 'Karaganda',
+    name: 'Мадина Б.',
+    location: 'Қарағанды',
     rating: 4,
-    summary: "Good experience overall. The transparency regarding the total amount to be repaid was helpful. I didn't feel misled at any point. Just remember that this is a short-term solution and should be used responsibly."
+    summary:
+      'Жалпы жақсы тәжірибе. Қайтару керек жалпы сома бойынша ашықтық пайдалы болды. Ешқандай сәтте алдалғандай сезінбедім. Бұл қысқа мерзімді шешім екенін және жауапты пайдалану керектігін ұмытпаңыз.'
   },
   {
     id: 5,
-    name: 'Ruslan M.',
-    location: 'Aktobe',
+    name: 'Руслан М.',
+    location: 'Ақтөбе',
     rating: 5,
-    summary: 'Very professional service. The terms and conditions were laid out clearly, without any confusing jargon. The process from application to receiving the funds was seamless. I recommend reading all the details carefully, as they are very upfront about the costs.'
+    summary:
+      'Өте кәсіби қызмет. Шарттар мен талаптар түсініксіз терминдерсіз анық көрсетілді. Өтінімнен қаражат алуға дейінгі процесс үздіксіз болды. Шығындар туралы өте ашық болғандықтан, барлық мәліметтерді мұқият оқуға кеңес беремін.'
   }
 ];

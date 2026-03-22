@@ -15,33 +15,33 @@ export default function Footer() {
               <span className="font-bold text-xl text-white tracking-tight">Zaimer.skin</span>
             </Link>
             <p className="text-sm text-slate-400 leading-relaxed mb-6">
-              Your trusted informational guide to online microloans in Kazakhstan. We aim to provide clear, transparent, and educational content to help you make informed financial decisions.
+              Қазақстандағы онлайн микроқарыздар жөніндегі сенімді ақпараттық нұсқаулық. Біз сізге саналы қаржылық шешім қабылдауға көмектесетін түсінікті және ашық материал ұсынуға тырысамыз.
             </p>
           </div>
 
           <div>
-            <h3 className="text-white font-semibold mb-6 uppercase tracking-wider text-sm">Quick Links</h3>
+            <h3 className="text-white font-semibold mb-6 uppercase tracking-wider text-sm">Жылдам сілтемелер</h3>
             <ul className="space-y-3 text-sm">
-              <li><Link to="/" className="hover:text-emerald-400 transition-colors">Home</Link></li>
-              <li><a href="/#about" className="hover:text-emerald-400 transition-colors">About Zaimer</a></li>
-              <li><Link to="/blog" className="hover:text-emerald-400 transition-colors">Blog</Link></li>
-              <li><Link to="/products" className="hover:text-emerald-400 transition-colors">Products & Services</Link></li>
-              <li><a href="/#reviews" className="hover:text-emerald-400 transition-colors">User Reviews</a></li>
-              <li><a href="/#faq" className="hover:text-emerald-400 transition-colors">FAQ</a></li>
+              <li><Link to="/" className="hover:text-emerald-400 transition-colors">Басты бет</Link></li>
+              <li><a href="/#about" className="hover:text-emerald-400 transition-colors">Zaimer туралы</a></li>
+              <li><Link to="/blog" className="hover:text-emerald-400 transition-colors">Блог</Link></li>
+              <li><Link to="/products" className="hover:text-emerald-400 transition-colors">Өнімдер мен қызметтер</Link></li>
+              <li><a href="/#reviews" className="hover:text-emerald-400 transition-colors">Пікірлер</a></li>
+              <li><a href="/#faq" className="hover:text-emerald-400 transition-colors">Жиі қойылатын сұрақтар</a></li>
             </ul>
           </div>
 
           <div>
-            <h3 className="text-white font-semibold mb-6 uppercase tracking-wider text-sm">Legal</h3>
+            <h3 className="text-white font-semibold mb-6 uppercase tracking-wider text-sm">Құқықтық ақпарат</h3>
             <ul className="space-y-3 text-sm">
-              <li><Link to="/legal/privacy-policy" className="hover:text-emerald-400 transition-colors">Privacy Policy</Link></li>
-              <li><Link to="/legal/terms-and-conditions" className="hover:text-emerald-400 transition-colors">Terms and Conditions</Link></li>
-              <li><Link to="/legal/disclaimer" className="hover:text-emerald-400 transition-colors">Disclaimer</Link></li>
+              <li><Link to="/legal/privacy-policy" className="hover:text-emerald-400 transition-colors">Құпиялылық саясаты</Link></li>
+              <li><Link to="/legal/terms-and-conditions" className="hover:text-emerald-400 transition-colors">Пайдалану шарттары</Link></li>
+              <li><Link to="/legal/disclaimer" className="hover:text-emerald-400 transition-colors">Жауапкершіліктен бас тарту</Link></li>
             </ul>
           </div>
 
           <div>
-            <h3 className="text-white font-semibold mb-6 uppercase tracking-wider text-sm">Contact Us</h3>
+            <h3 className="text-white font-semibold mb-6 uppercase tracking-wider text-sm">Бізбен байланыс</h3>
             <ul className="space-y-4 text-sm">
               <li className="flex items-start gap-3">
                 <Mail size={18} className="text-emerald-500 shrink-0 mt-0.5" />
@@ -58,10 +58,10 @@ export default function Footer() {
 
         <div className="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-slate-500 text-center md:text-left">
-            &copy; 2025 Zaimer.skin. All rights reserved. This website is for informational purposes only.
+            &copy; 2025 Zaimer.skin. Барлық құқық қорғалған. Бұл веб‑сайт тек ақпараттық мақсатта.
           </p>
           <div className="text-sm text-slate-500">
-            Designed to promote responsible borrowing.
+            Жауапты қарыз алуды насихаттау үшін әзірленген.
           </div>
         </div>
       </div>

@@ -17,10 +17,10 @@ export default function BlogPost() {
     return (
       <div className="min-h-screen flex items-center justify-center bg-slate-50">
         <div className="text-center">
-          <h1 className="text-4xl font-bold text-slate-900 mb-4">Article Not Found</h1>
-          <p className="text-slate-600 mb-8">The article you are looking for does not exist or has been removed.</p>
+          <h1 className="text-4xl font-bold text-slate-900 mb-4">Мақала табылмады</h1>
+          <p className="text-slate-600 mb-8">Сіз іздеген мақала жоқ немесе жойылған.</p>
           <Link to="/blog" className="inline-flex items-center gap-2 text-emerald-600 font-semibold hover:text-emerald-700">
-            <ArrowLeft size={20} /> Back to Blog
+            <ArrowLeft size={20} /> Блогқа оралу
           </Link>
         </div>
       </div>
@@ -36,7 +36,7 @@ export default function BlogPost() {
     <article className="bg-white min-h-screen py-20">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <Link to="/blog" className="inline-flex items-center gap-2 text-emerald-600 font-semibold hover:text-emerald-700 mb-12 transition-colors">
-          <ArrowLeft size={20} /> Back to Blog
+          <ArrowLeft size={20} /> Блогқа оралу
         </Link>
 
         <header className="mb-16">
@@ -50,11 +50,11 @@ export default function BlogPost() {
             </div>
             <div className="flex items-center gap-2">
               <User size={16} className="text-emerald-500" />
-              <span>Zaimer.skin Editorial Team</span>
+              <span>Zaimer.skin редакциясы</span>
             </div>
             <div className="flex items-center gap-2">
               <Clock size={16} className="text-emerald-500" />
-              <span>{readTime} min read</span>
+              <span>{readTime} мин оқу</span>
             </div>
           </div>
         </header>
@@ -111,7 +111,7 @@ export default function BlogPost() {
 
         <div className="mt-16 pt-8 border-t border-slate-100 text-center">
           <p className="text-sm text-slate-500">
-            Disclaimer: This article is for informational purposes only and does not constitute financial advice. Always review official terms before making any financial decision. See our <Link to="/legal/disclaimer" className="text-emerald-600 hover:text-emerald-700 font-medium">Disclaimer</Link> for full details.
+            Ескерту: бұл мақала тек ақпараттық мақсатта, қаржылық кеңес емес. Қаржылық шешім қабылдамас бұрын ресми шарттарды оқыңыз. Толық ақпарат: <Link to="/legal/disclaimer" className="text-emerald-600 hover:text-emerald-700 font-medium">Жауапкершіліктен бас тарту</Link>.
           </p>
         </div>
       </div>

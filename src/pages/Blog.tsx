@@ -7,9 +7,9 @@ export default function Blog() {
     <div className="bg-slate-50 min-h-screen py-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <h1 className="text-4xl md:text-5xl font-bold text-slate-900 mb-6 tracking-tight">Financial Education Blog</h1>
+          <h1 className="text-4xl md:text-5xl font-bold text-slate-900 mb-6 tracking-tight">Қаржылық сауаттылық блогы</h1>
           <p className="text-lg text-slate-600 leading-relaxed">
-            Explore our articles to understand how online microloans work, learn tips for responsible borrowing, and make informed financial decisions in Kazakhstan.
+            Онлайн микроқарыздардың қалай жұмыс істейтінін, жауапты қарыз алу кеңестерін білу үшін мақалаларды оқыңыз және Қазақстанда ақылды қаржылық шешімдер қабылдаңыз.
           </p>
         </div>
 
@@ -41,10 +41,10 @@ export default function Blog() {
                 </p>
                 <div className="flex items-center gap-4 text-slate-500 text-xs">
                   {'date' in post && post.date && (
-                    <span>{new Date(post.date).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}</span>
+                    <span>{new Date(post.date).toLocaleDateString('kk-KZ', { day: 'numeric', month: 'short', year: 'numeric' })}</span>
                   )}
                   {'readTime' in post && (post as { readTime?: number }).readTime && (
-                    <span>{(post as { readTime: number }).readTime} min read</span>
+                    <span>{(post as { readTime: number }).readTime} мин оқу</span>
                   )}
                 </div>
               </div>
@@ -53,7 +53,7 @@ export default function Blog() {
                   to={`/blog/${post.id}`} 
                   className="inline-flex items-center gap-2 text-emerald-600 font-semibold hover:text-emerald-700 transition-colors text-sm uppercase tracking-wider"
                 >
-                  Read Article <ArrowRight size={16} />
+                  Мақаланы оқу <ArrowRight size={16} />
                 </Link>
               </div>
             </article>

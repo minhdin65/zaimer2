@@ -22,13 +22,13 @@ export default function Header() {
 
           {/* Desktop Navigation */}
           <nav className="hidden md:flex space-x-8 items-center">
-            <Link to="/" className="text-slate-600 hover:text-emerald-600 font-medium transition-colors">Home</Link>
-            <a href="/#about" className="text-slate-600 hover:text-emerald-600 font-medium transition-colors">About Zaimer</a>
-            <Link to="/blog" className="text-slate-600 hover:text-emerald-600 font-medium transition-colors">Blog</Link>
-            <Link to="/products" className="text-slate-600 hover:text-emerald-600 font-medium transition-colors">Products & Services</Link>
-            <a href="/#reviews" className="text-slate-600 hover:text-emerald-600 font-medium transition-colors">User Reviews</a>
-            <a href="/#faq" className="text-slate-600 hover:text-emerald-600 font-medium transition-colors">FAQ</a>
-            <a href="#contact" className="text-slate-600 hover:text-emerald-600 font-medium transition-colors">Contact</a>
+            <Link to="/" className="text-slate-600 hover:text-emerald-600 font-medium transition-colors">Басты бет</Link>
+            <a href="/#about" className="text-slate-600 hover:text-emerald-600 font-medium transition-colors">Zaimer туралы</a>
+            <Link to="/blog" className="text-slate-600 hover:text-emerald-600 font-medium transition-colors">Блог</Link>
+            <Link to="/products" className="text-slate-600 hover:text-emerald-600 font-medium transition-colors">Өнімдер мен қызметтер</Link>
+            <a href="/#reviews" className="text-slate-600 hover:text-emerald-600 font-medium transition-colors">Пікірлер</a>
+            <a href="/#faq" className="text-slate-600 hover:text-emerald-600 font-medium transition-colors">Жиі қойылатын сұрақтар</a>
+            <a href="#contact" className="text-slate-600 hover:text-emerald-600 font-medium transition-colors">Байланыс</a>
           </nav>
 
           {/* Mobile menu button */}
@@ -47,13 +47,13 @@ export default function Header() {
       {isMenuOpen && (
         <div className="md:hidden bg-white border-t border-slate-100">
           <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3">
-            <Link to="/" onClick={toggleMenu} className="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:text-emerald-600 hover:bg-slate-50">Home</Link>
-            <a href="/#about" onClick={toggleMenu} className="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:text-emerald-600 hover:bg-slate-50">About Zaimer</a>
-            <Link to="/blog" onClick={toggleMenu} className="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:text-emerald-600 hover:bg-slate-50">Blog</Link>
-            <Link to="/products" onClick={toggleMenu} className="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:text-emerald-600 hover:bg-slate-50">Products & Services</Link>
-            <a href="/#reviews" onClick={toggleMenu} className="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:text-emerald-600 hover:bg-slate-50">User Reviews</a>
-            <a href="/#faq" onClick={toggleMenu} className="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:text-emerald-600 hover:bg-slate-50">FAQ</a>
-            <a href="#contact" onClick={toggleMenu} className="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:text-emerald-600 hover:bg-slate-50">Contact</a>
+            <Link to="/" onClick={toggleMenu} className="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:text-emerald-600 hover:bg-slate-50">Басты бет</Link>
+            <a href="/#about" onClick={toggleMenu} className="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:text-emerald-600 hover:bg-slate-50">Zaimer туралы</a>
+            <Link to="/blog" onClick={toggleMenu} className="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:text-emerald-600 hover:bg-slate-50">Блог</Link>
+            <Link to="/products" onClick={toggleMenu} className="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:text-emerald-600 hover:bg-slate-50">Өнімдер мен қызметтер</Link>
+            <a href="/#reviews" onClick={toggleMenu} className="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:text-emerald-600 hover:bg-slate-50">Пікірлер</a>
+            <a href="/#faq" onClick={toggleMenu} className="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:text-emerald-600 hover:bg-slate-50">Жиі қойылатын сұрақтар</a>
+            <a href="#contact" onClick={toggleMenu} className="block px-3 py-2 rounded-md text-base font-medium text-slate-700 hover:text-emerald-600 hover:bg-slate-50">Байланыс</a>
           </div>
         </div>
       )}
